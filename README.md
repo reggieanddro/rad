@@ -1,22 +1,27 @@
-# RAD — Reggie & Dro
+# Shop — Reggie & Dro
 
-**The business.** Texas licensed hemp operator. 13k+ KYC-verified members.
+Licensed Texas cannabis. If you came to buy, or to see whether the operator
+actually runs a regulated shop, this is your tab.
 
-## What you get here
-- Live strain reviews (LSTE: Look, Smell, Taste, Effect + ROI/$/Day)
-- Member smoking videos — KYC-gated, legally compliant
-- Tokenized co-creator rewards (stable coin spine)
+**Live store:** [reggieanddro.com](https://reggieanddro.com)
+
+## Worlds
+[Shop](https://github.com/reggieanddro/rad) ·
+[Cartoon](https://github.com/reggieanddro/hnc) ·
+[Policy](https://github.com/reggieanddro/ops) ·
+[Trade](https://github.com/reggieanddro/her) ·
+[Demand](https://github.com/reggieanddro/df) ·
+[Operate](https://github.com/reggieanddro/rpm-dna)
 
 ## For
-Cannabis/hemp operators, Texas consumers, members who want verified product data.
+- Shoppers who want the live menu, not a founder essay
+- Licensed operators comparing a real regulated retail stack
 
 ## Not for
-Tourists, under-21, hype buyers, "AI transformation" shoppers.
+- Unlicensed sourcing or “can you ship anyway”
+- Chatbot-on-checkout experiments
 
-## Receipts
-- [jesseniesen.com/business.html](https://jesseniesen.com/business.html) — full offer
-- [reggieanddro.com](https://reggieanddro.com) — live squeeze page
-- Veriff KYC: 3,583+ sessions imported
+## Next
+Open the shop → [reggieanddro.com](https://reggieanddro.com)
 
-## Feedback
-What would make this more valuable to your operation?
+Wrong tab? [File an issue](https://github.com/reggieanddro/rad/issues/new?title=wrong%20world)
